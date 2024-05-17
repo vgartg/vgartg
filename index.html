@@ -3,10 +3,208 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>vgartg</title>
+    <title>vgartg — Web Developer</title>
+    <meta name="description" content="Web разработчик. Создаю под ключ веб-приложения и сайты любой сложности индивидуально">
+    <meta name="keywords" content="fullstack, backend, developer, web, веб-разработка, москва, vgartg, разработка сайтов под ключ">
+    <link rel="canonical" href="https://vgartg.ru/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="/assets/icons/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
+
+    <script type="text/javascript" src="js/yandex_metrika.js"></script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/108539322" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="vgartg — Backend Developer">
+    <meta property="og:description" content="Backend разработчик. Реальные проекты и чистый код.">
+    <meta property="og:image" content="https://vgartg.ru/assets/images/og-image.jpg">
+    <meta property="og:url" content="https://vgartg.ru/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="vgartg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="vgartg — Backend Developer">
+    <meta name="twitter:description" content="Backend разработчик. Реальные проекты и чистый код.">
+    <meta name="twitter:image" content="https://vgartg.ru/assets/images/og-image.jpg">
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "vgartg",
+            "alternateName": "Горбанёв В.О.",
+            "jobTitle": "Backend Developer",
+            "url": "https://vgartg.ru/",
+            "sameAs": [
+                "https://github.com/vgartg",
+                "https://t.me/vgartg"
+            ],
+            "worksFor": {
+                "@type": "Organization",
+                "name": "Jammer"
+            },
+            "knowsAbout": ["Backend"]
+        }
+    </script>
 </head>
 <body>
-    <h1>vgartg</h1>
-    <p>Личный сайт. В разработке.</p>
+    <div id="header"></div>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="brand-mark fade-in" data-i18n="hero.brand"></div>
+                <h1 class="fade-in"><span data-i18n="hero.title"></span></h1>
+                <div class="typing-text fade-in delay-1">
+                    <span class="static-text" data-i18n="hero.typing_first"></span>
+                    <span class="changing-tech"></span>
+                </div>
+                <p class="fade-in delay-2" data-i18n="hero.description"></p>
+                <p class="fade-in delay-2" data-i18n="hero.second_description"></p>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <h2 class="section-title" data-i18n="about.title">Обо мне</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 data-i18n="about.subtitle">Web-разработчик</h3>
+                    <p data-i18n="about.text1">Занимаюсь разработкой с 2023 года. Специализируюсь на создании полноценных веб-приложений с использованием современных технологий.</p>
+                    <p data-i18n="about.text2">Мой подход сочетает в себе внимание к деталям, стремление к созданию чистого и поддерживаемого кода, а также понимание бизнес-потребностей.</p>
+                    <p data-i18n="about.text3">В настоящее время я также развиваю собственный проект Jammer - платформу для независимых разработчиков игр.</p>
+                </div>
+                <div class="about-image iam_img_block">
+                    <div class="placeholder-image">
+                        <img class="iam_img" loading="lazy" src="/assets/images/iam.jpg" alt="Developer image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects" id="projects">
+            <h2 class="section-title" data-i18n="projects.title">Мои проекты</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img">
+                        <img class="prg_img" loading="lazy" src="/assets/images/jammer.png" alt="Logo Jammer">
+                    </div>
+                    <div class="experience-date">
+                        <span class="date-range" data-i18n="experience.dateRanges.jammer"></span>
+                        <span class="duration-badge" data-i18n="experience.durations.jammer"></span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-i18n="projects.jammer.title"></h3>
+                        <p class="project-description" data-i18n="projects.jammer.description"></p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-img">
+                        <img class="prg_img" loading="lazy" src="/assets/images/trucker.png" alt="Logo Trucker">
+                    </div>
+                    <div class="experience-date">
+                        <span class="date-range" data-i18n="experience.dateRanges.trucker"></span>
+                        <span class="duration-badge" data-i18n="experience.durations.trucker"></span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-i18n="projects.trucker.title"></h3>
+                        <p class="project-description" data-i18n="projects.trucker.description"></p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-img">
+                        <img class="prg_img" loading="lazy" src="/assets/images/viomitra.png" alt="Logo VioMitra">
+                    </div>
+                    <div class="experience-date">
+                        <span class="date-range" data-i18n="experience.dateRanges.viomitra"></span>
+                        <span class="duration-badge" data-i18n="experience.durations.viomitra"></span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-i18n="projects.viomitra.title"></h3>
+                        <p class="project-description" data-i18n="projects.viomitra.description"></p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img purmarili-rnd-style-png">
+                        <img class="prg_img" loading="lazy" src="/assets/images/purmarili.png" alt="Logo Purmarili">
+                    </div>
+                    <div class="experience-date">
+                        <span class="date-range" data-i18n="experience.dateRanges.purmarili"></span>
+                        <span class="duration-badge" data-i18n="experience.durations.purmarili"></span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-i18n="projects.purmarili.title"></h3>
+                        <p class="project-description" data-i18n="projects.purmarili.description"></p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-img">
+                        <img class="prg_img" loading="lazy" src="/assets/images/gk_elina.png" alt="Logo Gk Elina">
+                    </div>
+                    <div class="experience-date">
+                        <span class="date-range" data-i18n="experience.dateRanges.elina"></span>
+                        <span class="duration-badge" data-i18n="experience.durations.elina"></span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-i18n="projects.elina.title"></h3>
+                        <p class="project-description" data-i18n="projects.elina.description"></p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img">
+                        <img class="prg_img" loading="lazy" src="/assets/images/prostor.png" alt="Logo JK Prostor">
+                    </div>
+                    <div class="experience-date">
+                        <span class="date-range" data-i18n="experience.dateRanges.prostor"></span>
+                        <span class="duration-badge" data-i18n="experience.durations.prostor"></span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-i18n="projects.prostor.title"></h3>
+                        <p class="project-description" data-i18n="projects.prostor.description"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <h2 class="section-title" data-i18n="contact.title">Свяжитесь со мной</h2>
+            <div class="contact-content">
+                <p data-i18n="contact.description">Всегда открыт к новым возможностям и интересным проектам. Свяжитесь со мной, и мы обсудим, как я могу помочь в реализации ваших идей.</p>
+                <div class="contact-links">
+                    <a href="mailto:vgartg@gmail.com" target="_blank" class="contact-link">
+                        <i class="fas fa-envelope"></i>
+                        <span>vgartg@gmail.com</span>
+                    </a>
+                    <a href="https://github.com/vgartg" target="_blank" class="contact-link">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://t.me/vgartg" target="_blank" class="contact-link">
+                        <i class="fab fa-telegram"></i>
+                        <span>Telegram</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer"></div>
+
+    <div id="cursor-circle"></div>
+    <div id="cursor-dot"></div>
+
+    <script src="/js/script.js"></script>
 </body>
 </html>
