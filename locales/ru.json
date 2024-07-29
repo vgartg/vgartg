@@ -1,0 +1,115 @@
+{
+  "nav": {
+    "home": "Главная",
+    "about": "Обо мне",
+    "projects": "Проекты",
+    "experience": "Опыт",
+    "contact": "Контакты"
+  },
+  "hero": {
+    "brand": "VGARTG",
+    "title": "Backend-разработчик",
+    "typing_first": "Создаю",
+    "description": "Я показываю путь человека, который работает с реальными системами, пишет код, принимает решения и отвечает за их последствия",
+    "second_description": "Мне интересны продукты, архитектура, бизнес и мышление, а не инфошум :)",
+    "projects": "Мой опыт",
+    "contact": "Связаться со мной"
+  },
+  "about": {
+    "title": "Обо мне",
+    "subtitle": "Backend & Team Lead разработчик",
+    "text1": "Занимаюсь разработкой с 2022 года. Работал с высоконагруженными B2B-системами, TMS- и B2B/B2G/B2C- платформами.",
+    "text2": "Мой подход — чистый код, наблюдаемость, автоматизация и понимание бизнес-ценности.",
+    "text3": "Сооснователь проекта Jammer (победитель акселератора, грант 1 млн рублей)",
+    "resume_btn": "Открыть резюме",
+    "resume_ru_badge": "только на русском"
+  },
+  "projects": {
+    "title": "Мой опыт",
+    "jammer": {
+      "title": "",
+      "description": "",
+      "requisites": "Детали организации",
+      "role": "Учредитель",
+      "fio": "Горбанёв В.О.",
+      "inn": "ИНН",
+      "kpp": "КПП",
+      "ogrn": "ОГРН"
+    },
+    "trucker": {
+      "title": "",
+      "description": ""
+    },
+    "viomitra": {
+      "title": "",
+      "description": ""
+    },
+    "purmarili": {
+      "title": "",
+      "description": ""
+    },
+    "elina": {
+      "title": "",
+      "description": ""
+    },
+    "prostor": {
+      "title": "",
+      "description": ""
+    },
+    "inDevelopment": "В разработке",
+    "prototype": "Прототип",
+    "product": "Продукт"
+  },
+  "experience": {
+    "title": "Опыт работы",
+    "trucker": {
+      "title": "Backend Developer",
+      "company": "Trucker Group"
+    },
+    "jammer": {
+      "title": "Founder / Backend Developer",
+      "company": "Jammer"
+    },
+    "viomitra": {
+      "title": "Backend Developer",
+      "company": "VIOMITRA"
+    },
+    "elina": {
+      "title": "Fullstack Developer",
+      "company": "ГК «Элина»"
+    },
+    "prostor": {
+      "title": "Fullstack Developer",
+      "company": "ЖК «Простор»"
+    },
+    "purmarili": {
+      "title": "Fullstack Developer",
+      "company": "Пурмарили"
+    },
+    "dateRanges": {
+      "trucker": "Декабрь 2024 — настоящее время",
+      "jammer": "Июль 2024 — Август 2026",
+      "elina": "Июнь 2025 — Август 2026",
+      "prostor": "Август 2025 — Август 2026",
+      "purmarili": "Май 2024 — Сентябрь 2025",
+      "viomitra": "Декабрь 2022 — Ноябрь 2024"
+    },
+    "durations": {
+      "trucker": "",
+      "jammer": "",
+      "elina": "",
+      "prostor": "",
+      "purmarili": "",
+      "viomitra": ""
+    }
+  },
+  "contact": {
+    "title": "Свяжитесь со мной",
+    "description": "Всегда открыт к новым возможностям и интересным проектам. Свяжитесь со мной, и мы обсудим, как я могу помочь в реализации ваших идей"
+  },
+  "404": {
+    "title": "Страница не найдена",
+    "message": "К сожалению, такой страницы не существует. Возможно, она была перемещена или вы указали неверный адрес",
+    "home": "На главную"
+  }
+}
