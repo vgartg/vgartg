@@ -2138,3 +2138,4 @@ body:not(.mouse-move) #cursor-dot {
 .resume-btn:hover .resume-btn-icon {
     transform: translate(2px, -2px);
 }
+.project-img { gap: 1.2rem; } /* grid alignment */
