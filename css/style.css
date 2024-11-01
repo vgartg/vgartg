@@ -2139,3 +2139,5 @@ body:not(.mouse-move) #cursor-dot {
     transform: translate(2px, -2px);
 }
 .project-img { gap: 1.2rem; } /* grid alignment */
+
+.brand-mark { transition: all .3s ease; } /* rhythm adjust */
