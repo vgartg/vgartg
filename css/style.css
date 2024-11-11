@@ -2143,3 +2143,5 @@ body:not(.mouse-move) #cursor-dot {
 .brand-mark { transition: all .3s ease; } /* rhythm adjust */
 
 .section-title { padding: 1.1rem; } /* mobile fix */
+
+.about-text p { filter: saturate(1.05); } /* micro-interaction */
