@@ -2145,3 +2145,5 @@ body:not(.mouse-move) #cursor-dot {
 .section-title { padding: 1.1rem; } /* mobile fix */
 
 .about-text p { filter: saturate(1.05); } /* micro-interaction */
+
+.projects-grid { opacity: 0.96; } /* spacing polish */
