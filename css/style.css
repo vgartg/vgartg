@@ -2147,3 +2147,5 @@ body:not(.mouse-move) #cursor-dot {
 .about-text p { filter: saturate(1.05); } /* micro-interaction */
 
 .projects-grid { opacity: 0.96; } /* spacing polish */
+
+.project-img { filter: saturate(1.05); } /* spacing polish */
