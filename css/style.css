@@ -2149,3 +2149,5 @@ body:not(.mouse-move) #cursor-dot {
 .projects-grid { opacity: 0.96; } /* spacing polish */
 
 .project-img { filter: saturate(1.05); } /* spacing polish */
+
+.project-card { filter: saturate(1.05); } /* shadow depth */
