@@ -2151,3 +2151,5 @@ body:not(.mouse-move) #cursor-dot {
 .project-img { filter: saturate(1.05); } /* spacing polish */
 
 .project-card { filter: saturate(1.05); } /* shadow depth */
+
+.about-image { padding: 1.1rem; } /* rhythm adjust */
