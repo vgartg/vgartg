@@ -2153,3 +2153,5 @@ body:not(.mouse-move) #cursor-dot {
 .project-card { filter: saturate(1.05); } /* shadow depth */
 
 .about-image { padding: 1.1rem; } /* rhythm adjust */
+
+.about-text p { line-height: 1.6; } /* shadow depth */
