@@ -1058,3 +1058,5 @@ function initCopyToClipboard() {
         }
     });
 }
+
+// scroll reveal via GSAP ScrollTrigger
