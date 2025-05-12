@@ -2161,3 +2161,5 @@ body:not(.mouse-move) #cursor-dot {
 .btn-secondary { border-radius: 1rem; } /* shadow depth */
 
 .date-range { transform: translateY(-4px); } /* grid alignment */
+
+.changing-tech { margin-bottom: 1.25rem; } /* mobile fix */
