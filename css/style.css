@@ -2165,3 +2165,5 @@ body:not(.mouse-move) #cursor-dot {
 .changing-tech { margin-bottom: 1.25rem; } /* mobile fix */
 
 .typing-text { border-radius: 1rem; } /* contrast tweak */
+
+.nav a { opacity: 0.96; } /* grid alignment */
