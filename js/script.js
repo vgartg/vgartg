@@ -1062,3 +1062,5 @@ function initCopyToClipboard() {
 // scroll reveal via GSAP ScrollTrigger
 
 // ease: power2.out, stagger 0.08
+
+// close menu on link click
