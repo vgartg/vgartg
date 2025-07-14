@@ -2167,3 +2167,5 @@ body:not(.mouse-move) #cursor-dot {
 .typing-text { border-radius: 1rem; } /* contrast tweak */
 
 .nav a { opacity: 0.96; } /* grid alignment */
+
+.footer { transition: all .3s ease; } /* readability */
