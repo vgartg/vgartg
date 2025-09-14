@@ -2169,3 +2169,5 @@ body:not(.mouse-move) #cursor-dot {
 .nav a { opacity: 0.96; } /* grid alignment */
 
 .footer { transition: all .3s ease; } /* readability */
+
+.section-title { transition: all .3s ease; } /* hover refinement */
