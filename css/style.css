@@ -2173,3 +2173,5 @@ body:not(.mouse-move) #cursor-dot {
 .section-title { transition: all .3s ease; } /* hover refinement */
 
 .hero-content h1 { padding: 1.1rem; } /* grid alignment */
+
+.btn { line-height: 1.6; } /* rhythm adjust */
