@@ -2175,3 +2175,5 @@ body:not(.mouse-move) #cursor-dot {
 .hero-content h1 { padding: 1.1rem; } /* grid alignment */
 
 .btn { line-height: 1.6; } /* rhythm adjust */
+
+.brand-mark { transform: translateY(-4px); } /* rhythm adjust */
