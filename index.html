@@ -1,225 +1,615 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>vgartg — Web Developer</title>
-    <meta name="description" content="Web разработчик. Создаю под ключ веб-приложения и сайты любой сложности индивидуально">
-    <meta name="keywords" content="fullstack, backend, developer, web, веб-разработка, москва, vgartg, разработка сайтов под ключ">
-    <link rel="canonical" href="https://vgartg.ru/">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image/x-icon" href="/assets/icons/favicon.ico">
-    <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>vgartg — Senior Go Backend</title>
+<meta name="description" content="Валерий Горбанёв (vgartg) — Senior backend-разработчик на Go. Highload, event-driven архитектура, fintech. Trucker Group, VIOMITRA, Jammer.">
+<link rel="icon" type="image/x-icon" href="/assets/icons/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
+<link rel="canonical" href="https://vgartg.ru/">
+<meta name="keywords" content="go, golang, backend, разработчик, highload, event-driven, микросервисы, kafka, kubernetes, vgartg, Валерий Горбанёв">
+<meta name="author" content="Валерий Горбанёв">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="vgartg — Senior Go Backend">
+<meta property="og:description" content="Senior backend-разработчик на Go. Highload, event-driven, fintech. Trucker Group, VIOMITRA, Jammer.">
+<meta property="og:image" content="https://vgartg.ru/assets/images/og-image.jpg">
+<meta property="og:url" content="https://vgartg.ru/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="vgartg">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="vgartg — Senior Go Backend">
+<meta name="twitter:description" content="Senior backend-разработчик на Go. Highload, event-driven, fintech.">
+<meta name="twitter:image" content="https://vgartg.ru/assets/images/og-image.jpg">
+<script type="text/javascript" src="/js/yandex_metrika.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Валерий Горбанёв","alternateName":"vgartg","jobTitle":"Senior Backend Developer (Go)","url":"https://vgartg.ru/","email":"mailto:vgartg@gmail.com","sameAs":["https://github.com/vgartg","https://t.me/vgartg"],"knowsAbout":["Go","Backend","Highload","Event-driven architecture","Kubernetes","PostgreSQL","Kafka"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0A0D0B;
+  --bg-2:#0E1311;
+  --card:#121815;
+  --card-2:#161D19;
+  --ink:#EAEEE9;
+  --ink-soft:#A7B0A8;
+  --muted:#6C756D;
+  --line:rgba(255,255,255,.09);
+  --line-2:rgba(255,255,255,.15);
+  --green:#1FE086;
+  --green-soft:rgba(31,224,134,.14);
+  --emerald:#06271B;
+  --emerald-2:#0A3A28;
+  --r:26px;
+  --maxw:1280px;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{
+  font-family:'Onest',system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.5;
+  overflow-x:hidden;
+  -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;
+  -webkit-touch-callout:none;
+}
+body.menu-open{overflow:hidden}
+::selection{background:transparent;color:inherit}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+img{display:block;max-width:100%;-webkit-user-drag:none;user-select:none;pointer-events:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.mono{font-family:'Onest',system-ui,sans-serif;font-weight:500;letter-spacing:.02em}
+.eyebrow{font-family:'Onest',system-ui,sans-serif;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.display{font-family:'Unbounded',sans-serif;font-weight:700;letter-spacing:-.02em;line-height:.98}
 
-    <script type="text/javascript" src="js/yandex_metrika.js"></script>
-    <noscript><div><img src="https://mc.yandex.ru/watch/108539322" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+/* ---------- background glow ---------- */
+.bgfx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.bgfx::before{content:"";position:absolute;top:-18%;left:50%;width:min(1100px,120vw);height:700px;transform:translateX(-50%);background:radial-gradient(ellipse at center,rgba(31,224,134,.12),transparent 62%);filter:blur(10px)}
+.bgfx::after{content:"";position:absolute;bottom:-20%;right:-10%;width:640px;height:640px;background:radial-gradient(circle,rgba(31,224,134,.07),transparent 65%)}
+main,header,footer{position:relative;z-index:1}
 
-    <!-- Open Graph -->
-    <meta property="og:title" content="vgartg — Backend Developer">
-    <meta property="og:description" content="Backend разработчик. Реальные проекты и чистый код.">
-    <meta property="og:image" content="https://vgartg.ru/assets/images/og-image.jpg">
-    <meta property="og:url" content="https://vgartg.ru/">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="vgartg">
+/* ---------- cursor ---------- */
+#cur{position:fixed;top:0;left:0;width:30px;height:30px;border:1.5px solid rgba(234,238,233,.55);border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:9999;transition:width .22s var(--ease),height .22s var(--ease),background .22s,border-color .22s,opacity .3s;opacity:0}
+#curdot{position:fixed;top:0;left:0;width:4px;height:4px;background:var(--green);border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:10000;opacity:0;transition:opacity .3s}
+body.cursor-on #cur,body.cursor-on #curdot{opacity:1}
+#cur.hot{width:40px;height:40px;background:var(--green-soft);border-color:var(--green)}
+#cur.hot~#curdot,body.cursor-on #cur.hot{}
+@media (pointer:coarse){#cur,#curdot{display:none!important}}
 
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="vgartg — Backend Developer">
-    <meta name="twitter:description" content="Backend разработчик. Реальные проекты и чистый код.">
-    <meta name="twitter:image" content="https://vgartg.ru/assets/images/og-image.jpg">
+/* ---------- header ---------- */
+header{position:fixed;top:0;left:0;width:100%;z-index:900;transition:transform .4s var(--ease)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:18px clamp(20px,5vw,64px);max-width:var(--maxw);margin:0 auto}
+header::before{content:"";position:absolute;inset:0;background:rgba(10,13,11,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);opacity:0;transition:opacity .4s;border-bottom:1px solid transparent}
+header.scrolled::before{opacity:1;border-bottom-color:var(--line)}
+.bar>*{position:relative;z-index:1}
+.logo{font-family:'Unbounded';font-weight:700;font-size:1.3rem;letter-spacing:-.02em;display:flex;align-items:center;gap:1px}
+.logo b{color:var(--green)}
+.nav{display:flex;gap:2rem;align-items:center}
+.nav a{font-size:.94rem;font-weight:500;color:var(--ink-soft);position:relative;padding:4px 0;transition:color .25s}
+.nav a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--green);transition:width .3s var(--ease)}
+.nav a:hover{color:var(--ink)}.nav a:hover::after{width:100%}
+.hgroup{display:flex;align-items:center;gap:14px}
+.langs{display:flex;gap:2px;background:rgba(255,255,255,.06);border-radius:999px;padding:3px}
+.langs button{font-family:'Onest',system-ui,sans-serif;font-size:.72rem;font-weight:500;border:none;background:none;color:var(--muted);padding:5px 10px;border-radius:999px;cursor:pointer;transition:.25s;letter-spacing:.04em}
+.langs button.on{background:var(--ink);color:var(--bg)}
+.pill{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:.9rem;padding:11px 20px;border-radius:999px;background:var(--ink);color:var(--bg);transition:transform .3s var(--ease),background .3s,color .3s;cursor:pointer}
+.pill .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(31,224,134,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(31,224,134,.5)}70%{box-shadow:0 0 0 8px rgba(31,224,134,0)}100%{box-shadow:0 0 0 0 rgba(31,224,134,0)}}
+.pill:hover{transform:translateY(-2px)}
+.pill.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line-2)}
+.pill.ghost:hover{border-color:var(--ink)}
+.pill.green{background:var(--green);color:#04120B}
+.burger{display:none;width:46px;height:46px;border:1.5px solid var(--line-2);border-radius:14px;background:none;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.burger span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.3s var(--ease)}
+.burger.on span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.on span:nth-child(2){opacity:0}
+.burger.on span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "Person",
-            "name": "vgartg",
-            "alternateName": "Горбанёв В.О.",
-            "jobTitle": "Backend Developer",
-            "url": "https://vgartg.ru/",
-            "sameAs": [
-                "https://github.com/vgartg",
-                "https://t.me/vgartg"
-            ],
-            "worksFor": {
-                "@type": "Organization",
-                "name": "Jammer"
-            },
-            "knowsAbout": ["Backend"]
-        }
-    </script>
+/* mobile sheet */
+.sheet{position:fixed;inset:0;z-index:850;background:var(--bg);display:flex;flex-direction:column;justify-content:center;padding:0 28px;transform:translateY(-100%);transition:transform .55s var(--ease);visibility:hidden}
+.sheet.on{transform:translateY(0);visibility:visible}
+.sheet a{font-family:'Unbounded';font-weight:700;font-size:clamp(2rem,10vw,3rem);letter-spacing:-.02em;padding:.3em 0;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.sheet a span.n{font-family:'Onest';font-size:.8rem;color:var(--muted);font-weight:400}
+.sheet-foot{margin-top:2.4rem;display:flex;gap:1rem;flex-wrap:wrap}
+
+/* ---------- hero ---------- */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:120px;padding-bottom:48px;position:relative}
+.hero-eye{display:flex;align-items:center;gap:12px;margin-bottom:28px}
+.hero-eye .ln{height:1px;width:46px;background:var(--line-2)}
+h1.hero-h{font-size:clamp(2.3rem,8.2vw,7.2rem)}
+h1.hero-h .em{color:var(--green)}
+h1.hero-h .g{color:var(--ink-soft)}
+.hero-sub{margin-top:30px;max-width:640px;font-size:clamp(1.02rem,1.6vw,1.26rem);color:var(--ink-soft)}
+.type-line{margin-top:18px;font-family:'Onest',system-ui,sans-serif;font-size:clamp(.92rem,1.5vw,1.12rem);color:var(--ink);min-height:1.6em}
+.type-line .tw{color:var(--green)}
+.caret{display:inline-block;width:9px;height:1.05em;background:var(--green);margin-left:3px;transform:translateY(2px);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero-cta{margin-top:40px;display:flex;gap:14px;flex-wrap:wrap}
+.hero-meta{margin-top:56px;display:flex;flex-wrap:wrap;gap:36px;border-top:1px solid var(--line);padding-top:26px}
+.hero-meta .mi .k{font-family:'Unbounded';font-weight:700;font-size:1.5rem;letter-spacing:-.02em}
+.hero-meta .mi .l{font-size:.82rem;color:var(--muted);margin-top:4px;max-width:200px}
+
+/* ---------- marquee ---------- */
+.marq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;background:var(--bg-2)}
+.marq-track{display:flex;gap:0;white-space:nowrap;width:max-content;animation:scrollx 42s linear infinite}
+.marq-track span{font-family:'Unbounded';font-weight:600;font-size:clamp(1rem,2.1vw,1.55rem);padding:18px 24px;letter-spacing:-.01em;display:inline-flex;align-items:center;gap:24px;color:var(--ink)}
+.marq-track span::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--green);flex:none}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+
+/* ---------- section scaffolding ---------- */
+section.sec{padding:clamp(70px,10vw,140px) 0}
+.shead{display:flex;align-items:flex-end;justify-content:space-between;gap:1.5rem;margin-bottom:clamp(40px,6vw,72px);flex-wrap:wrap}
+.shead h2{font-family:'Unbounded';font-weight:700;letter-spacing:-.02em;line-height:1;font-size:clamp(1.9rem,5vw,3.3rem)}
+.shead .idx{font-family:'Onest';font-size:.76rem;color:var(--muted);letter-spacing:.12em}
+
+/* about */
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,72px);align-items:start}
+.about-left{position:sticky;top:112px}
+.avail{display:inline-flex;align-items:center;gap:9px;margin-top:1.8rem;font-family:'Onest';font-size:.78rem;color:var(--ink-soft);border:1px solid var(--line-2);border-radius:999px;padding:9px 15px}
+.avail .d{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(31,224,134,.6);animation:pulse 2.4s infinite}
+.about-lead{font-family:'Unbounded';font-weight:600;font-size:clamp(1.35rem,2.6vw,2.05rem);letter-spacing:-.02em;line-height:1.2}
+.about-lead .em{color:var(--green)}
+.about-body p{color:var(--ink-soft);margin-top:1.1rem;font-size:1.02rem}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:1.8rem}
+.chip{font-family:'Onest';font-size:.76rem;padding:7px 13px;border:1px solid var(--line-2);border-radius:999px;color:var(--ink-soft);transition:.25s}
+.chip:hover{border-color:var(--green);color:var(--green);transform:translateY(-2px)}
+.portrait{position:relative;border-radius:var(--r);overflow:hidden;background:var(--card);aspect-ratio:4/5;border:1px solid var(--line)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:grayscale(.1) contrast(1.02);transition:transform .8s var(--ease),filter .6s}
+.portrait:hover img{transform:scale(1.04);filter:grayscale(0)}
+.portrait .tag{position:absolute;left:16px;bottom:16px;background:rgba(10,13,11,.66);color:var(--ink);backdrop-filter:blur(6px);font-family:'Onest';font-size:.72rem;padding:8px 13px;border-radius:999px;border:1px solid var(--line)}
+
+/* work cards (classic image-top blocks) */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:clamp(20px,2.4vw,32px)}
+.pcard{position:relative;border-radius:16px;background:var(--card);border:1px solid var(--line);overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s,border-color .35s;display:flex;flex-direction:column}
+.pcard::before{content:"";position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(31,224,134,.10),transparent);transition:left .65s var(--ease);z-index:3;pointer-events:none}
+.pcard:hover::before{left:100%}
+.pcard:hover{transform:translateY(-10px);border-color:var(--line-2);box-shadow:0 22px 44px -24px rgba(0,0,0,.6)}
+.pcard .media{position:relative;width:100%;height:200px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:var(--card-2)}
+.pcard .media img{width:100%;height:auto;transition:transform .5s var(--ease)}
+.pcard:hover .media img{transform:scale(1.05)}
+.pcard .media::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:3px;background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease);z-index:2}
+.pcard:hover .media::after{transform:scaleX(1)}
+.pcard .pdate{display:flex;flex-direction:column;align-items:center;gap:.5rem;padding:1.15rem 1.25rem .25rem}
+.pcard .range{font-weight:600;color:var(--ink);font-size:.95rem;white-space:nowrap}
+.pcard .dur{background:var(--green-soft);color:var(--green);padding:.3rem .8rem;border-radius:1rem;font-size:.8rem;font-weight:600;border:1px solid rgba(31,224,134,.3);white-space:nowrap}
+.pcard .pbody{padding:.85rem 1.5rem 1.6rem;flex:1}
+.pcard h3{font-family:'Unbounded';font-weight:600;font-size:1.4rem;letter-spacing:-.02em;margin-bottom:.35rem}
+.pcard .role{color:var(--ink-soft);font-size:.98rem}
+
+/* approach editorial list (emerald panel) */
+.caps{background:linear-gradient(160deg,var(--emerald),#041a12);color:var(--ink);border-radius:var(--r);border:1px solid rgba(31,224,134,.16)}
+.caps .capinner{padding:clamp(34px,5vw,60px)}
+.caps .shead h2{color:#fff}
+.caps .shead .idx{color:rgba(255,255,255,.5)}
+.cap{display:grid;grid-template-columns:72px 1fr;gap:18px;align-items:center;padding:clamp(22px,3vw,32px) 0;border-top:1px solid rgba(255,255,255,.12);cursor:default;transition:padding .4s var(--ease)}
+.cap:last-child{border-bottom:1px solid rgba(255,255,255,.12)}
+.cap .cn{font-family:'Onest';font-size:.82rem;color:var(--green);display:flex;align-items:center;gap:8px}
+.cap .cn::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green)}
+.cap .ct{display:flex;align-items:baseline;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.cap h3{font-family:'Unbounded';font-weight:600;font-size:clamp(1.5rem,4vw,2.6rem);letter-spacing:-.02em;color:rgba(255,255,255,.52);transition:color .4s}
+.cap:hover h3{color:#fff}
+.cap:hover{padding-left:14px}
+.cap .cd{max-width:440px;color:rgba(255,255,255,.64);font-size:.95rem}
+
+/* contact */
+.cta-block{text-align:center;padding:clamp(60px,9vw,120px) 0}
+.cta-block h2{font-family:'Unbounded';font-weight:700;letter-spacing:-.02em;line-height:1;font-size:clamp(2.2rem,8vw,5.6rem)}
+.cta-block h2 .em{color:var(--green)}
+.cta-block p{max-width:540px;margin:24px auto 0;color:var(--ink-soft);font-size:1.06rem}
+.contacts{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:40px}
+.clink{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border:1.5px solid var(--line-2);border-radius:999px;font-weight:600;transition:.3s var(--ease);background:var(--card);cursor:pointer}
+.clink:hover{border-color:var(--ink);transform:translateY(-3px)}
+.clink.mail{background:var(--green);color:#04120B;border-color:var(--green)}
+.clink.mail:hover{background:#13c875;border-color:#13c875}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:40px 0}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.foot .fl{font-family:'Unbounded';font-weight:700;font-size:1.25rem}
+.foot .fl b{color:var(--green)}
+.foot .fr{font-size:.84rem;color:var(--muted);font-family:'Onest'}
+.foot nav{display:flex;gap:18px;flex-wrap:wrap}
+.foot nav a{font-size:.86rem;color:var(--ink-soft);transition:.25s}
+.foot nav a:hover{color:var(--green)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(32px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important}.marq-track{animation:none}.caret{animation:none}.bgfx{display:none}}
+
+/* toast */
+#toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:13px 22px;border-radius:999px;font-weight:600;font-size:.9rem;opacity:0;pointer-events:none;transition:.35s var(--ease);z-index:12000;display:flex;align-items:center;gap:9px}
+#toast .dot{width:7px;height:7px;border-radius:50%;background:var(--green)}
+#toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media (max-width:900px){
+  .nav,.hgroup .pill.header-cta{display:none}
+  .burger{display:flex}
+  .about{grid-template-columns:1fr}
+  .about-left{position:static}
+  .portrait{max-width:420px}
+}
+@media (max-width:560px){
+  .hero-meta{gap:22px}
+  .hero-meta .mi .k{font-size:1.3rem}
+  .pcard .media{height:180px}
+}
+</style>
+<noscript><div><img src="https://mc.yandex.ru/watch/108539322" style="position:absolute;left:-9999px;" alt="" /></div></noscript>
 </head>
 <body>
-    <div id="header"></div>
+<div class="bgfx"></div>
+<div id="cur"></div><div id="curdot"></div>
 
-    <main>
-        <section class="hero" id="home">
-            <div class="hero-content">
-                <div class="brand-mark fade-in" data-i18n="hero.brand"></div>
-                <h1 class="fade-in"><span data-i18n="hero.title"></span></h1>
-                <div class="typing-text fade-in delay-1">
-                    <span class="static-text" data-i18n="hero.typing_first"></span>
-                    <span class="changing-tech"></span>
-                </div>
-                <p class="fade-in delay-2" data-i18n="hero.description"></p>
-                <p class="fade-in delay-2" data-i18n="hero.second_description"></p>
-            </div>
-        </section>
+<header id="header">
+  <div class="bar">
+    <a href="#top" class="logo">vgartg<b>.</b></a>
+    <nav class="nav">
+      <a href="#about" data-i18n="nav.about"></a>
+      <a href="#work" data-i18n="nav.work"></a>
+      <a href="#approach" data-i18n="nav.approach"></a>
+      <a href="#contact" data-i18n="nav.contact"></a>
+    </nav>
+    <div class="hgroup">
+      <div class="langs">
+        <button data-lang="ru">RU</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <a href="#contact" class="pill header-cta"><span class="dot"></span><span data-i18n="cta.short"></span></a>
+      <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
 
-        <section class="about" id="about">
-            <h2 class="section-title" data-i18n="about.title">Обо мне</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <h3 data-i18n="about.subtitle">Web-разработчик</h3>
-                    <p data-i18n="about.text1">Занимаюсь разработкой с 2023 года. Специализируюсь на создании полноценных веб-приложений с использованием современных технологий.</p>
-                    <p data-i18n="about.text2">Мой подход сочетает в себе внимание к деталям, стремление к созданию чистого и поддерживаемого кода, а также понимание бизнес-потребностей.</p>
-                    <p data-i18n="about.text3">В настоящее время я также развиваю собственный проект Jammer - платформу для независимых разработчиков игр.</p>
-                </div>
-                <div class="about-image iam_img_block">
-                    <div class="placeholder-image">
-                        <img class="iam_img" loading="lazy" src="/assets/images/iam.jpg" alt="Developer image">
-                    </div>
-                </div>
-            </div>
-        </section>
+<div class="sheet">
+  <a href="#about"><span data-i18n="nav.about"></span><span class="n">01</span></a>
+  <a href="#work"><span data-i18n="nav.work"></span><span class="n">02</span></a>
+  <a href="#approach"><span data-i18n="nav.approach"></span><span class="n">03</span></a>
+  <a href="#contact"><span data-i18n="nav.contact"></span><span class="n">04</span></a>
+  <div class="sheet-foot">
+    <a href="https://t.me/vgartg" class="pill green" target="_blank" rel="noopener">Telegram</a>
+    <a href="https://github.com/vgartg" class="pill ghost" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div>
 
-        <section class="projects" id="projects">
-            <h2 class="section-title" data-i18n="projects.title">Мои проекты</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-img">
-                        <img class="prg_img" loading="lazy" src="/assets/images/jammer.png" alt="Logo Jammer">
-                    </div>
-                    <div class="experience-date">
-                        <span class="date-range" data-i18n="experience.dateRanges.jammer"></span>
-                        <span class="duration-badge" data-i18n="experience.durations.jammer"></span>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title" data-i18n="projects.jammer.title"></h3>
-                        <p class="project-description" data-i18n="projects.jammer.description"></p>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-img">
-                        <img class="prg_img" loading="lazy" src="/assets/images/trucker.png" alt="Logo Trucker">
-                    </div>
-                    <div class="experience-date">
-                        <span class="date-range" data-i18n="experience.dateRanges.trucker"></span>
-                        <span class="duration-badge" data-i18n="experience.durations.trucker"></span>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title" data-i18n="projects.trucker.title"></h3>
-                        <p class="project-description" data-i18n="projects.trucker.description"></p>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-img">
-                        <img class="prg_img" loading="lazy" src="/assets/images/viomitra.png" alt="Logo VioMitra">
-                    </div>
-                    <div class="experience-date">
-                        <span class="date-range" data-i18n="experience.dateRanges.viomitra"></span>
-                        <span class="duration-badge" data-i18n="experience.durations.viomitra"></span>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title" data-i18n="projects.viomitra.title"></h3>
-                        <p class="project-description" data-i18n="projects.viomitra.description"></p>
-                    </div>
-                </div>
+<main id="top">
+  <section class="hero wrap" id="home">
+    <div class="hero-eye rv">
+      <span class="ln"></span>
+      <span class="eyebrow" data-i18n="hero.eyebrow"></span>
+    </div>
+    <h1 class="hero-h display rv d1">
+      <span data-i18n="hero.l1"></span><br>
+      <span class="g" data-i18n="hero.l2"></span> <span class="em" data-i18n="hero.l3"></span>
+    </h1>
+    <div class="type-line rv d2"><span class="tw" id="typew"></span><span class="caret"></span></div>
+    <p class="hero-sub rv d2" data-i18n="hero.sub"></p>
+    <div class="hero-cta rv d3">
+      <a href="#contact" class="pill"><span class="dot"></span><span data-i18n="cta.discuss"></span></a>
+      <a href="/assets/resume.pdf" target="_blank" rel="noopener" class="pill ghost" data-i18n="cta.resume"></a>
+    </div>
+    <div class="hero-meta rv d3">
+      <div class="mi"><div class="k" data-i18n="meta.1k"></div><div class="l" data-i18n="meta.1l"></div></div>
+      <div class="mi"><div class="k" data-i18n="meta.2k"></div><div class="l" data-i18n="meta.2l"></div></div>
+      <div class="mi"><div class="k" data-i18n="meta.3k"></div><div class="l" data-i18n="meta.3l"></div></div>
+    </div>
+  </section>
 
-                <div class="project-card">
-                    <div class="project-img purmarili-rnd-style-png">
-                        <img class="prg_img" loading="lazy" src="/assets/images/purmarili.png" alt="Logo Purmarili">
-                    </div>
-                    <div class="experience-date">
-                        <span class="date-range" data-i18n="experience.dateRanges.purmarili"></span>
-                        <span class="duration-badge" data-i18n="experience.durations.purmarili"></span>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title" data-i18n="projects.purmarili.title"></h3>
-                        <p class="project-description" data-i18n="projects.purmarili.description"></p>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-img">
-                        <img class="prg_img" loading="lazy" src="/assets/images/gk_elina.png" alt="Logo Gk Elina">
-                    </div>
-                    <div class="experience-date">
-                        <span class="date-range" data-i18n="experience.dateRanges.elina"></span>
-                        <span class="duration-badge" data-i18n="experience.durations.elina"></span>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title" data-i18n="projects.elina.title"></h3>
-                        <p class="project-description" data-i18n="projects.elina.description"></p>
-                    </div>
-                </div>
+  <div class="marq" aria-hidden="true">
+    <div class="marq-track" id="marq"></div>
+  </div>
 
-                <div class="project-card">
-                    <div class="project-img">
-                        <img class="prg_img" loading="lazy" src="/assets/images/prostor.png" alt="Logo JK Prostor">
-                    </div>
-                    <div class="experience-date">
-                        <span class="date-range" data-i18n="experience.dateRanges.prostor"></span>
-                        <span class="duration-badge" data-i18n="experience.durations.prostor"></span>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title" data-i18n="projects.prostor.title"></h3>
-                        <p class="project-description" data-i18n="projects.prostor.description"></p>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <!-- ABOUT -->
+  <section class="sec wrap" id="about">
+    <div class="shead rv">
+      <h2 data-i18n="about.title"></h2>
+      <span class="idx">01 — <span data-i18n="about.idx"></span></span>
+    </div>
+    <div class="about">
+      <div class="about-left">
+        <p class="about-lead rv" data-i18n-html="about.lead"></p>
+        <div class="chips rv d1" id="chips"></div>
+        <div class="avail rv d2"><span class="d"></span><span data-i18n="about.avail"></span></div>
+      </div>
+      <div class="about-body rv d1">
+        <div class="portrait" style="margin-bottom:26px">
+          <img src="/assets/images/valery.jpg" alt="Валерий Горбанёв">
+          <span class="tag">Валерий · Go</span>
+        </div>
+        <p data-i18n="about.p1"></p>
+        <p data-i18n="about.p2"></p>
+        <p data-i18n="about.p3"></p>
+      </div>
+    </div>
+  </section>
 
-        <section class="contact" id="contact">
-            <h2 class="section-title" data-i18n="contact.title">Свяжитесь со мной</h2>
-            <div class="contact-content">
-                <p data-i18n="contact.description">Всегда открыт к новым возможностям и интересным проектам. Свяжитесь со мной, и мы обсудим, как я могу помочь в реализации ваших идей.</p>
-                <div class="contact-links">
-                    <a href="mailto:vgartg@gmail.com" target="_blank" class="contact-link">
-                        <i class="fas fa-envelope"></i>
-                        <span>vgartg@gmail.com</span>
-                    </a>
-                    <a href="https://github.com/vgartg" target="_blank" class="contact-link">
-                        <i class="fab fa-github"></i>
-                        <span>GitHub</span>
-                    </a>
-                    <a href="https://t.me/vgartg" target="_blank" class="contact-link">
-                        <i class="fab fa-telegram"></i>
-                        <span>Telegram</span>
-                    </a>
-                </div>
-            </div>
-        </section>
-    </main>
+  <!-- WORK -->
+  <section class="sec wrap" id="work">
+    <div class="shead rv">
+      <h2 data-i18n="work.title"></h2>
+      <span class="idx">02 — <span data-i18n="work.idx"></span></span>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
 
-    <div id="footer"></div>
+  <!-- APPROACH -->
+  <section class="sec wrap" id="approach">
+    <div class="caps rv">
+      <div class="capinner">
+        <div class="shead">
+          <h2 data-i18n="caps.title"></h2>
+          <span class="idx">03 — <span data-i18n="caps.idx"></span></span>
+        </div>
+        <div id="caps"></div>
+      </div>
+    </div>
+  </section>
 
-    <div id="cursor-circle"></div>
-    <div id="cursor-dot"></div>
+  <!-- CONTACT -->
+  <section class="wrap" id="contact">
+    <div class="cta-block">
+      <div class="eyebrow rv" style="margin-bottom:22px" data-i18n="contact.eyebrow"></div>
+      <h2 class="rv d1"><span data-i18n="contact.t1"></span> <span class="em" data-i18n="contact.t2"></span></h2>
+      <p class="rv d2" data-i18n="contact.sub"></p>
+      <div class="contacts rv d2">
+        <a href="https://t.me/vgartg" target="_blank" rel="noopener" class="clink">Telegram</a>
+        <a href="https://github.com/vgartg" target="_blank" rel="noopener" class="clink">GitHub</a>
+        <a href="#" class="clink mail" id="mail" data-mail="vgartg@gmail.com">vgartg@gmail.com</a>
+      </div>
+    </div>
+  </section>
+</main>
 
-    <script src="/js/script.js"></script>
+<footer>
+  <div class="wrap foot">
+    <div class="fl">vgartg<b>.</b></div>
+    <nav>
+      <a href="#about" data-i18n="nav.about"></a>
+      <a href="#work" data-i18n="nav.work"></a>
+      <a href="#approach" data-i18n="nav.approach"></a>
+      <a href="#contact" data-i18n="nav.contact"></a>
+    </nav>
+    <div class="fr">© <span id="yr"></span> Горбанёв В.О.</div>
+  </div>
+</footer>
+
+<div id="toast"><span class="dot"></span><span id="toast-txt"></span></div>
+
+<script>
+/* ---------------- i18n data ---------------- */
+const I18N={
+ ru:{
+  nav:{about:"Обо мне",work:"Опыт",approach:"Подход",contact:"Контакты"},
+  cta:{short:"Связаться",discuss:"Обсудить проект",resume:"Резюме ↗"},
+  hero:{eyebrow:"Senior Go-разработчик · Москва",
+    l1:"Бэкенд,",l2:"который",l3:"держит нагрузку",
+    sub:"Проектирую highload и event-driven системы на Go. Пишу отказоустойчивый код, принимаю архитектурные решения и отвечаю за их последствия в проде.",
+    typewords:["highload, который не падает","event-driven архитектуру","сервисы, которые масштабируются","код, за который не стыдно"]},
+  meta:{"1k":"4+","1l":"года в проде на Go","2k":"1300 RPS","2l":"пик нагрузки · p95 < 80 мс","3k":"Jammer","3l":"грант ФСИ · победитель акселератора"},
+  marq:["Go","Gin / Chi","gRPC","PostgreSQL","pgx / sqlc","Kafka","RabbitMQ","Redis","Kubernetes","Helm","Docker","Prometheus","Grafana","OpenTelemetry","Sentry","pprof","k6","WebSocket","GitLab CI","Python","LangGraph","pgvector"],
+  about:{title:"Обо мне",idx:"кто я",
+    lead:"Делаю backend для высоконагруженных <span class='em'>B2B / TMS</span> и fintech-платформ. Подход — чистый код, наблюдаемость и автоматизация.",
+    p1:"4+ года в коммерческой разработке на Go. Специализируюсь на highload, event-driven архитектуре и fintech/payments — там, где цена ошибки измеряется деньгами и доверием клиента.",
+    p2:"Пишу микросервисы на Go: concurrency (goroutines, channels, context, errgroup), отказоустойчивость, наблюдаемость и профилирование (pprof, trace).",
+    p3:"Интегрирую LLM в продакшен (Python, LangGraph, pgvector) для автоматизации внутренних процессов. Сооснователь Jammer — победитель акселератора SBS Creative, грант ФСИ.",
+    chips:["Go","Gin / Chi","gRPC · protobuf","PostgreSQL","pgx / sqlc","Kafka · RabbitMQ","Redis","Kubernetes · Helm","Docker","Prometheus · Grafana","OpenTelemetry","Python · LangGraph"],
+    avail:"Открыт к задачам · 2026"},
+  work:{title:"Опыт и проекты",idx:"избранное",
+    cats:{product:"Продукт",company:"Компания",founder:"Фаундер",freelance:"Заказ"},
+    present:"наст. время",
+    items:[
+     {k:"trucker",cat:"company",name:"Trucker Group",role:"Backend Engineer · Go",start:"2024-12",end:"present"},
+     {k:"jammer",cat:"founder",name:"Jammer",role:"Сооснователь · Backend",start:"2024-07",end:"2026-08"},
+     {k:"viomitra",cat:"company",name:"VIOMITRA",role:"Go Backend Developer",start:"2022-11",end:"2024-11"},
+     {k:"elina",cat:"freelance",name:"ГК «Элина»",role:"Fullstack Developer",start:"2025-06",end:"2026-08"},
+     {k:"prostor",cat:"freelance",name:"ЖК «Простор»",role:"Fullstack Developer",start:"2025-08",end:"2026-08"},
+     {k:"purmarili",cat:"freelance",name:"Пурмарили",role:"Fullstack Developer",start:"2024-05",end:"2025-09"}
+    ]},
+  caps:{title:"Как я работаю",idx:"подход",
+    items:[
+     {t:"Backend",d:"Микросервисы на Go: goroutines, channels, context, errgroup. Отказоустойчивость и highload — пики до 1300 RPS, p95 < 80 мс."},
+     {t:"Event-driven",d:"Асинхрон на Kafka и RabbitMQ: идемпотентные консьюмеры, transactional outbox, DLQ, at-least-once без потерь."},
+     {t:"Инфраструктура",d:"Kubernetes, Helm, GitLab CI и наблюдаемость: Prometheus, Grafana, OpenTelemetry, Sentry. Профилирование через pprof/trace."},
+     {t:"AI & продукт",d:"Интеграция LLM в прод (Python, LangGraph, pgvector) для автоматизации. Понимаю бизнес-ценность, а не только тикет."}
+    ]},
+  contact:{eyebrow:"Открыт к задачам и проектам",t1:"Обсудим ваш",t2:"проект?",
+    sub:"Всегда открыт к новым возможностям и интересным задачам. Напишите — и обсудим, чем я могу помочь."},
+ },
+ en:{
+  nav:{about:"About",work:"Work",approach:"Approach",contact:"Contact"},
+  cta:{short:"Get in touch",discuss:"Discuss a project",resume:"Resume ↗"},
+  hero:{eyebrow:"Senior Go Developer · Moscow",
+    l1:"Backend that",l2:"holds",l3:"the load",
+    sub:"I design high-load and event-driven systems in Go. I write fault-tolerant code, make architectural decisions and own their consequences in production.",
+    typewords:["high load that won't fall","event-driven architecture","systems that scale","code you're not ashamed of"]},
+  meta:{"1k":"4+","1l":"years in Go production","2k":"1300 RPS","2l":"peak load · p95 < 80 ms","3k":"Jammer","3l":"FASIE grant · accelerator winner"},
+  marq:["Go","Gin / Chi","gRPC","PostgreSQL","pgx / sqlc","Kafka","RabbitMQ","Redis","Kubernetes","Helm","Docker","Prometheus","Grafana","OpenTelemetry","Sentry","pprof","k6","WebSocket","GitLab CI","Python","LangGraph","pgvector"],
+  about:{title:"About me",idx:"who i am",
+    lead:"I build backend for high-load <span class='em'>B2B / TMS</span> and fintech platforms. My approach — clean code, observability and automation.",
+    p1:"4+ years of commercial development in Go. I specialize in high-load, event-driven architecture and fintech/payments — where the cost of a mistake is measured not in bugs, but in money and client trust.",
+    p2:"I write Go microservices: concurrency (goroutines, channels, context, errgroup), fault tolerance, observability and profiling (pprof, trace).",
+    p3:"I integrate LLMs into production (Python, LangGraph, pgvector) to automate internal processes. Co-founder of Jammer — accelerator winner (SBS Creative), FASIE grant.",
+    chips:["Go","Gin / Chi","gRPC · protobuf","PostgreSQL","pgx / sqlc","Kafka · RabbitMQ","Redis","Kubernetes · Helm","Docker","Prometheus · Grafana","OpenTelemetry","Python · LangGraph"],
+    avail:"Open to work · 2026"},
+  work:{title:"Work & projects",idx:"selected",
+    cats:{product:"Product",company:"Company",founder:"Founder",freelance:"Client"},
+    present:"present",
+    items:[
+     {k:"trucker",cat:"company",name:"Trucker Group",role:"Backend Engineer · Go",start:"2024-12",end:"present"},
+     {k:"jammer",cat:"founder",name:"Jammer",role:"Co-founder · Backend",start:"2024-07",end:"2026-08"},
+     {k:"viomitra",cat:"company",name:"VIOMITRA",role:"Go Backend Developer",start:"2022-11",end:"2024-11"},
+     {k:"elina",cat:"freelance",name:"Elina Group",role:"Fullstack Developer",start:"2025-06",end:"2026-08"},
+     {k:"prostor",cat:"freelance",name:"Prostor Residential",role:"Fullstack Developer",start:"2025-08",end:"2026-08"},
+     {k:"purmarili",cat:"freelance",name:"Purmarili",role:"Fullstack Developer",start:"2024-05",end:"2025-09"}
+    ]},
+  caps:{title:"How I work",idx:"approach",
+    items:[
+     {t:"Backend",d:"Go microservices: goroutines, channels, context, errgroup. Fault tolerance and high load — peaks up to 1300 RPS, p95 < 80 ms."},
+     {t:"Event-driven",d:"Async on Kafka and RabbitMQ: idempotent consumers, transactional outbox, DLQ, at-least-once with no losses."},
+     {t:"Infrastructure",d:"Kubernetes, Helm, GitLab CI and observability: Prometheus, Grafana, OpenTelemetry, Sentry. Profiling via pprof/trace."},
+     {t:"AI & product",d:"LLM in production (Python, LangGraph, pgvector) for automation. I understand business value, not just the ticket."}
+    ]},
+  contact:{eyebrow:"Open to work & projects",t1:"Let's build your",t2:"project?",
+    sub:"Always open to new opportunities and interesting problems. Drop a line and let's discuss how I can help."},
+ }
+};
+const IMG={trucker:"trucker",jammer:"jammer",viomitra:"viomitra",elina:"gk_elina",prostor:"prostor",purmarili:"purmarili"};
+
+/* ------------- duration helper ------------- */
+function monthsBetween(start,end){
+  const [sy,sm]=start.split("-").map(Number);
+  const e=end==="present"?new Date():(()=>{const[y,m]=end.split("-").map(Number);return new Date(y,m-1,1);})();
+  return (e.getFullYear()-sy)*12+(e.getMonth()-(sm-1))+1;
+}
+function fmtDur(m,lang){
+  const y=Math.floor(m/12),mo=m%12;
+  if(lang==="ru"){
+    const yl=(n)=>n===1?"год":(n>=2&&n<=4?"года":"лет");
+    const ml=(n)=>"мес";
+    if(y===0)return `${mo} ${ml(mo)}`;
+    if(mo===0)return `${y} ${yl(y)}`;
+    return `${y} ${yl(y)} ${mo} ${ml(mo)}`;
+  }else{
+    if(y===0)return `${mo} mo`;
+    if(mo===0)return `${y} ${y===1?"yr":"yrs"}`;
+    return `${y} ${y===1?"yr":"yrs"} ${mo} mo`;
+  }
+}
+function monName(ym,lang){
+  const [y,m]=ym.split("-").map(Number);
+  const ru=["янв","фев","мар","апр","мая","июн","июл","авг","сен","окт","ноя","дек"];
+  const en=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  return `${(lang==="ru"?ru:en)[m-1]} ${y}`;
+}
+
+/* ------------- render ------------- */
+let LANG=localStorage.getItem("vg-lang")||"ru";
+function t(path){return path.split(".").reduce((o,k)=>o&&o[k],I18N[LANG]);}
+
+function render(){
+  const d=I18N[LANG];
+  document.documentElement.lang=LANG;
+  document.querySelectorAll("[data-i18n]").forEach(el=>{const v=t(el.getAttribute("data-i18n"));if(v!=null)el.textContent=v;});
+  document.querySelectorAll("[data-i18n-html]").forEach(el=>{const v=t(el.getAttribute("data-i18n-html"));if(v!=null)el.innerHTML=v;});
+  document.querySelectorAll(".langs button").forEach(b=>b.classList.toggle("on",b.dataset.lang===LANG));
+
+  // marquee (double for seamless loop)
+  const mk=d.marq.concat(d.marq).map(w=>`<span>${w}</span>`).join("");
+  document.getElementById("marq").innerHTML=mk;
+
+  // chips
+  document.getElementById("chips").innerHTML=d.about.chips.map(c=>`<span class="chip">${c}</span>`).join("");
+
+  // work grid
+  document.getElementById("grid").innerHTML=d.work.items.map((it,i)=>{
+    const m=monthsBetween(it.start,it.end);
+    const range=`${monName(it.start,LANG)} — ${it.end==="present"?d.work.present:monName(it.end,LANG)}`;
+    return `<article class="pcard rv ${i%2?'d1':''}">
+      <div class="media"><img src="/assets/images/${IMG[it.k]}.png" alt="${it.name}" loading="lazy"></div>
+      <div class="pdate"><span class="range">${range}</span><span class="dur">${fmtDur(m,LANG)}</span></div>
+      <div class="pbody">
+        <h3>${it.name}</h3>
+        <div class="role">${it.role}</div>
+      </div></article>`;
+  }).join("");
+
+  // caps
+  document.getElementById("caps").innerHTML=d.caps.items.map((c,i)=>`
+    <div class="cap rv">
+      <div class="cn">0${i+1}</div>
+      <div class="ct"><h3>${c.t}</h3><div class="cd">${c.d}</div></div>
+    </div>`).join("");
+
+  observeReveal();
+  startType();
+}
+
+/* typewriter */
+let typeTimer=null,tw=0,tc=0,del=false;
+function startType(){
+  if(typeTimer)clearTimeout(typeTimer);
+  tw=0;tc=0;del=false;
+  const el=document.getElementById("typew");
+  const words=I18N[LANG].hero.typewords;
+  if(window.matchMedia("(prefers-reduced-motion:reduce)").matches){el.textContent=words[0];return;}
+  (function loop(){
+    const w=words[tw];
+    el.textContent=del?w.slice(0,tc-1):w.slice(0,tc+1);
+    tc+=del?-1:1;
+    let sp=del?40:85;
+    if(!del&&tc===w.length){sp=1600;del=true;}
+    else if(del&&tc===0){del=false;tw=(tw+1)%words.length;sp=260;}
+    typeTimer=setTimeout(loop,sp);
+  })();
+}
+
+/* reveal */
+let io=null;
+function observeReveal(){
+  if(io)io.disconnect();
+  io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.12,rootMargin:"0px 0px -8% 0px"});
+  document.querySelectorAll(".rv:not(.in)").forEach(el=>io.observe(el));
+}
+
+/* header + lang + menu + cursor + copy */
+function init(){
+  document.getElementById("yr").textContent=new Date().getFullYear();
+  render();
+
+  // lang
+  document.querySelectorAll(".langs button").forEach(b=>b.addEventListener("click",()=>{
+    LANG=b.dataset.lang;localStorage.setItem("vg-lang",LANG);render();
+  }));
+
+  // header scroll
+  const header=document.getElementById("header");
+  let last=0;
+  addEventListener("scroll",()=>{
+    const y=scrollY;
+    header.classList.toggle("scrolled",y>20);
+    if(y>last&&y>400&&!document.body.classList.contains("menu-open"))header.style.transform="translateY(-100%)";
+    else header.style.transform="translateY(0)";
+    last=y;
+  },{passive:true});
+
+  // mobile sheet
+  const burger=document.querySelector(".burger"),sheet=document.querySelector(".sheet");
+  const toggle=(on)=>{burger.classList.toggle("on",on);sheet.classList.toggle("on",on);document.body.classList.toggle("menu-open",on);};
+  burger.addEventListener("click",()=>toggle(!sheet.classList.contains("on")));
+  sheet.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>toggle(false)));
+
+  // copy email
+  const mail=document.getElementById("mail");
+  mail.addEventListener("click",async(e)=>{
+    e.preventDefault();
+    const v=mail.dataset.mail;
+    try{await navigator.clipboard.writeText(v);}catch(_){}
+    showToast(LANG==="ru"?"Почта скопирована":"Email copied");
+    location.href="mailto:"+v;
+  });
+
+  // cursor
+  if(matchMedia("(pointer:fine)").matches){
+    const cur=document.getElementById("cur"),dot=document.getElementById("curdot");
+    let x=innerWidth/2,y=innerHeight/2,cx=x,cy=y;
+    addEventListener("mousemove",e=>{x=e.clientX;y=e.clientY;dot.style.transform=`translate(${x}px,${y}px) translate(-50%,-50%)`;document.body.classList.add("cursor-on");});
+    (function a(){cx+=(x-cx)*.18;cy+=(y-cy)*.18;cur.style.transform=`translate(${cx}px,${cy}px) translate(-50%,-50%)`;requestAnimationFrame(a);})();
+    document.addEventListener("mouseover",e=>{if(e.target.closest("a,button,.pcard,.chip,.cap,.clink"))cur.classList.add("hot");});
+    document.addEventListener("mouseout",e=>{if(e.target.closest("a,button,.pcard,.chip,.cap,.clink"))cur.classList.remove("hot");});
+  }
+}
+let toastT=null;
+function showToast(msg){const el=document.getElementById("toast");document.getElementById("toast-txt").textContent=msg;el.classList.add("on");clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove("on"),1800);}
+
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
+</script>
 </body>
 </html>
-<!-- projects: reorder -->
-
-<!-- about: copy pass -->
-
-<!-- a11y: alt text -->
-
-<!-- perf: loading=lazy -->
-
-<!-- seo: meta description -->
-
-<!-- projects: order -->
-
-<!-- footer: year 2025 -->
-
-<!-- copy: typo fix -->
