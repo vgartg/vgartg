@@ -14,7 +14,7 @@ async function loadTranslations(lang) {
 
 function updateContent(lang) {
     document.documentElement.lang = lang;
-    
+     
     document.querySelectorAll('[data-i18n]').forEach(element => {
         const key = element.getAttribute('data-i18n');
         const translation = getTranslation(translations[lang], key);
@@ -225,7 +225,7 @@ function updateExperienceDurations() {
         {
             key: 'jammer',
             startDate: '2024-07-01',
-            endDate: 'present'
+            endDate: '2026-08-01'
         },
         {
             key: 'elina',
