@@ -29,6 +29,7 @@
 | [Claude-Communication-Bot](https://github.com/vgartg/Claude-Communication-Bot) | Telegram bot for chatting during an active Claude session | Python | 3 |
 | [YART-Tent](https://github.com/vgartg/YART-Tent) | Vanilla SPA for YART-Tent | — | 3 |
 | [Panther-and-Buninsky](https://github.com/vgartg/Panther-and-Buninsky) | Vanilla SPA for Panther & Buninsky | — | 2 |
+| [ChasoslovApp](https://github.com/vgartg/chasoslov-app) | Web application (with mobile support) for posting Orthodox prayer books and collections of religious rules | Go | 1 |
 
 ---
 
