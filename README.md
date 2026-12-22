@@ -27,9 +27,9 @@
 | [Web-Parsing-Bot](https://github.com/vgartg/Web-Parsing-Bot) | Parsing bot for code generation on a web service | Python | 10 |
 | [Splyshechka](https://github.com/Den0110/splyshechka) | Mobile app that helps you track and improve your sleep with a customizable alarm | Dart | 5 |
 | [Claude-Communication-Bot](https://github.com/vgartg/Claude-Communication-Bot) | Telegram bot for chatting during an active Claude session | Python | 3 |
+| [ChasoslovApp](https://github.com/vgartg/chasoslov-app) | Web application (with mobile support) for posting Orthodox prayer books and collections of religious rules | Go | 3 |
 | [YART-Tent](https://github.com/vgartg/YART-Tent) | Vanilla SPA for YART-Tent | — | 3 |
 | [Panther-and-Buninsky](https://github.com/vgartg/Panther-and-Buninsky) | Vanilla SPA for Panther & Buninsky | — | 2 |
-| [ChasoslovApp](https://github.com/vgartg/chasoslov-app) | Web application (with mobile support) for posting Orthodox prayer books and collections of religious rules | Go | 1 |
 
 ---
 
