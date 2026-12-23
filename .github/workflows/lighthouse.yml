@@ -1,0 +1,20 @@
+name: Lighthouse
+
+on:
+  schedule:
+    - cron: '30 6 * * 1'   # every Monday at 06:30 UTC
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Lighthouse audit of vgartg.ru
+        uses: treosh/lighthouse-ci-action@v12
+        with:
+          urls: |
+            https://vgartg.ru/
+          uploadArtifacts: true
+          temporaryPublicStorage: true
