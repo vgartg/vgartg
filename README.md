@@ -25,9 +25,10 @@
 | [TG-Bot-with-DeepSeek-API-Integration](https://github.com/vgartg/TG-Bot-with-DeepSeek-API-Integration) | Telegram bot answering civil-law questions via DeepSeek | Python | 11 |
 | [BlockCraft-Learner-Game](https://github.com/vgartg/BlockCraft-Learner-Game) | PyGame sandbox built to teach Python | Python | 10 |
 | [Web-Parsing-Bot](https://github.com/vgartg/Web-Parsing-Bot) | Parsing bot for code generation on a web service | Python | 10 |
+| [ChasoslovApp](https://github.com/vgartg/chasoslov-app) | Web application (with mobile support) for posting Orthodox prayer books and collections of religious rules | Go | 8 |
+| [Claude-Communication-Bot](https://github.com/vgartg/Claude-Communication-Bot) | Telegram bot for chatting during an active Claude session | Python | 7 |
+| [CamParking](https://github.com/vgartg/camparking) | Web dashboard for Dom.ru cameras and intercom that opens doors and uses in-browser YOLOX to find free courtyard parking. | Go | 6 |
 | [Splyshechka](https://github.com/Den0110/splyshechka) | Mobile app that helps you track and improve your sleep with a customizable alarm | Dart | 5 |
-| [Claude-Communication-Bot](https://github.com/vgartg/Claude-Communication-Bot) | Telegram bot for chatting during an active Claude session | Python | 3 |
-| [ChasoslovApp](https://github.com/vgartg/chasoslov-app) | Web application (with mobile support) for posting Orthodox prayer books and collections of religious rules | Go | 3 |
 | [YART-Tent](https://github.com/vgartg/YART-Tent) | Vanilla SPA for YART-Tent | — | 3 |
 | [Panther-and-Buninsky](https://github.com/vgartg/Panther-and-Buninsky) | Vanilla SPA for Panther & Buninsky | — | 2 |
 
