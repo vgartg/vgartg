@@ -144,7 +144,7 @@ h1.hero-h .g{color:var(--ink-soft)}
 @keyframes scrollx{to{transform:translateX(-50%)}}
 
 /* ---------- section scaffolding ---------- */
-section.sec{padding:clamp(70px,10vw,140px) 0}
+section.sec{padding-top:clamp(70px,10vw,140px);padding-bottom:clamp(70px,10vw,140px)}
 .shead{display:flex;align-items:flex-end;justify-content:space-between;gap:1.5rem;margin-bottom:clamp(40px,6vw,72px);flex-wrap:wrap}
 .shead h2{font-family:'Unbounded';font-weight:700;letter-spacing:-.02em;line-height:1;font-size:clamp(1.9rem,5vw,3.3rem)}
 .shead .idx{font-family:'Onest';font-size:.76rem;color:var(--muted);letter-spacing:.12em}
@@ -240,6 +240,7 @@ footer{border-top:1px solid var(--line);padding:40px 0}
 @media (max-width:560px){
   .hero-meta{gap:22px}
   .hero-meta .mi .k{font-size:1.3rem}
+  .grid{grid-template-columns:1fr}
   .pcard .media{height:180px}
 }
 </style>
@@ -253,27 +254,27 @@ footer{border-top:1px solid var(--line);padding:40px 0}
   <div class="bar">
     <a href="#top" class="logo">vgartg<b>.</b></a>
     <nav class="nav">
-      <a href="#about" data-i18n="nav.about"></a>
-      <a href="#work" data-i18n="nav.work"></a>
-      <a href="#approach" data-i18n="nav.approach"></a>
-      <a href="#contact" data-i18n="nav.contact"></a>
+      <a href="#about" data-i18n="nav.about">Обо мне</a>
+      <a href="#work" data-i18n="nav.work">Опыт</a>
+      <a href="#approach" data-i18n="nav.approach">Подход</a>
+      <a href="#contact" data-i18n="nav.contact">Контакты</a>
     </nav>
     <div class="hgroup">
       <div class="langs">
         <button data-lang="ru">RU</button>
         <button data-lang="en">EN</button>
       </div>
-      <a href="#contact" class="pill header-cta"><span class="dot"></span><span data-i18n="cta.short"></span></a>
+      <a href="#contact" class="pill header-cta"><span class="dot"></span><span data-i18n="cta.short">Связаться</span></a>
       <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
 
 <div class="sheet">
-  <a href="#about"><span data-i18n="nav.about"></span><span class="n">01</span></a>
-  <a href="#work"><span data-i18n="nav.work"></span><span class="n">02</span></a>
-  <a href="#approach"><span data-i18n="nav.approach"></span><span class="n">03</span></a>
-  <a href="#contact"><span data-i18n="nav.contact"></span><span class="n">04</span></a>
+  <a href="#about"><span data-i18n="nav.about">Обо мне</span><span class="n">01</span></a>
+  <a href="#work"><span data-i18n="nav.work">Опыт</span><span class="n">02</span></a>
+  <a href="#approach"><span data-i18n="nav.approach">Подход</span><span class="n">03</span></a>
+  <a href="#contact"><span data-i18n="nav.contact">Контакты</span><span class="n">04</span></a>
   <div class="sheet-foot">
     <a href="https://t.me/vgartg" class="pill green" target="_blank" rel="noopener">Telegram</a>
     <a href="https://github.com/vgartg" class="pill ghost" target="_blank" rel="noopener">GitHub</a>
@@ -284,22 +285,22 @@ footer{border-top:1px solid var(--line);padding:40px 0}
   <section class="hero wrap" id="home">
     <div class="hero-eye rv">
       <span class="ln"></span>
-      <span class="eyebrow" data-i18n="hero.eyebrow"></span>
+      <span class="eyebrow" data-i18n="hero.eyebrow">Senior Go-разработчик · Москва</span>
     </div>
     <h1 class="hero-h display rv d1">
-      <span data-i18n="hero.l1"></span><br>
-      <span class="g" data-i18n="hero.l2"></span> <span class="em" data-i18n="hero.l3"></span>
+      <span data-i18n="hero.l1">Бэкенд,</span><br>
+      <span class="g" data-i18n="hero.l2">который</span> <span class="em" data-i18n="hero.l3">держит нагрузку</span>
     </h1>
     <div class="type-line rv d2"><span class="tw" id="typew"></span><span class="caret"></span></div>
-    <p class="hero-sub rv d2" data-i18n="hero.sub"></p>
+    <p class="hero-sub rv d2" data-i18n="hero.sub">Проектирую highload и event-driven системы на Go. Пишу отказоустойчивый код, принимаю архитектурные решения и отвечаю за их последствия в проде.</p>
     <div class="hero-cta rv d3">
-      <a href="#contact" class="pill"><span class="dot"></span><span data-i18n="cta.discuss"></span></a>
-      <a href="/assets/resume.pdf" target="_blank" rel="noopener" class="pill ghost" data-i18n="cta.resume"></a>
+      <a href="#contact" class="pill"><span class="dot"></span><span data-i18n="cta.discuss">Обсудить проект</span></a>
+      <a href="/assets/resume.pdf" target="_blank" rel="noopener" class="pill ghost" data-i18n="cta.resume">Резюме ↗</a>
     </div>
     <div class="hero-meta rv d3">
-      <div class="mi"><div class="k" data-i18n="meta.1k"></div><div class="l" data-i18n="meta.1l"></div></div>
-      <div class="mi"><div class="k" data-i18n="meta.2k"></div><div class="l" data-i18n="meta.2l"></div></div>
-      <div class="mi"><div class="k" data-i18n="meta.3k"></div><div class="l" data-i18n="meta.3l"></div></div>
+      <div class="mi"><div class="k" data-i18n="meta.1k">4+</div><div class="l" data-i18n="meta.1l">года в проде на Go</div></div>
+      <div class="mi"><div class="k" data-i18n="meta.2k">1300 RPS</div><div class="l" data-i18n="meta.2l">пик нагрузки · p95 &lt; 80 мс</div></div>
+      <div class="mi"><div class="k" data-i18n="meta.3k">Jammer</div><div class="l" data-i18n="meta.3l">грант ФСИ · победитель акселератора</div></div>
     </div>
   </section>
 
@@ -310,23 +311,23 @@ footer{border-top:1px solid var(--line);padding:40px 0}
   <!-- ABOUT -->
   <section class="sec wrap" id="about">
     <div class="shead rv">
-      <h2 data-i18n="about.title"></h2>
-      <span class="idx">01 — <span data-i18n="about.idx"></span></span>
+      <h2 data-i18n="about.title">Обо мне</h2>
+      <span class="idx">01 — <span data-i18n="about.idx">кто я</span></span>
     </div>
     <div class="about">
       <div class="about-left">
-        <p class="about-lead rv" data-i18n-html="about.lead"></p>
-        <div class="chips rv d1" id="chips"></div>
-        <div class="avail rv d2"><span class="d"></span><span data-i18n="about.avail"></span></div>
+        <p class="about-lead rv" data-i18n-html="about.lead">Делаю backend для высоконагруженных <span class='em'>B2B / TMS</span> и fintech-платформ. Подход — чистый код, наблюдаемость и автоматизация.</p>
+        <div class="chips rv d1" id="chips"><span class="chip">Go</span><span class="chip">Gin / Chi</span><span class="chip">gRPC · protobuf</span><span class="chip">PostgreSQL</span><span class="chip">pgx / sqlc</span><span class="chip">Kafka · RabbitMQ</span><span class="chip">Redis</span><span class="chip">Kubernetes · Helm</span><span class="chip">Docker</span><span class="chip">Prometheus · Grafana</span><span class="chip">OpenTelemetry</span><span class="chip">Python · LangGraph</span></div>
+        <div class="avail rv d2"><span class="d"></span><span data-i18n="about.avail">Открыт к задачам · 2026</span></div>
       </div>
       <div class="about-body rv d1">
         <div class="portrait" style="margin-bottom:26px">
-          <img src="/assets/images/valery.jpg" alt="Валерий Горбанёв">
+          <img src="/assets/images/valery.jpg" alt="Валерий Горбанёв — Senior Go backend-разработчик">
           <span class="tag">Валерий · Go</span>
         </div>
-        <p data-i18n="about.p1"></p>
-        <p data-i18n="about.p2"></p>
-        <p data-i18n="about.p3"></p>
+        <p data-i18n="about.p1">4+ года в коммерческой разработке на Go. Специализируюсь на highload, event-driven архитектуре и fintech/payments — там, где цена ошибки измеряется деньгами и доверием клиента.</p>
+        <p data-i18n="about.p2">Пишу микросервисы на Go: concurrency (goroutines, channels, context, errgroup), отказоустойчивость, наблюдаемость и профилирование (pprof, trace).</p>
+        <p data-i18n="about.p3">Интегрирую LLM в продакшен (Python, LangGraph, pgvector) для автоматизации внутренних процессов. Сооснователь Jammer — победитель акселератора SBS Creative, грант ФСИ.</p>
       </div>
     </div>
   </section>
@@ -334,10 +335,17 @@ footer{border-top:1px solid var(--line);padding:40px 0}
   <!-- WORK -->
   <section class="sec wrap" id="work">
     <div class="shead rv">
-      <h2 data-i18n="work.title"></h2>
-      <span class="idx">02 — <span data-i18n="work.idx"></span></span>
+      <h2 data-i18n="work.title">Опыт и проекты</h2>
+      <span class="idx">02 — <span data-i18n="work.idx">избранное</span></span>
     </div>
-    <div class="grid" id="grid"></div>
+    <div class="grid" id="grid">
+      <article class="pcard"><div class="media"><img src="/assets/images/trucker.png" alt="Trucker Group" loading="lazy"></div><div class="pdate"><span class="range">дек 2024 — наст. время</span><span class="dur">2 года 2 мес</span></div><div class="pbody"><h3>Trucker Group</h3><div class="role">Backend Engineer · Go</div></div></article>
+      <article class="pcard"><div class="media"><img src="/assets/images/jammer.png" alt="Jammer" loading="lazy"></div><div class="pdate"><span class="range">июл 2024 — авг 2026</span><span class="dur">2 года 2 мес</span></div><div class="pbody"><h3>Jammer</h3><div class="role">Сооснователь · Backend</div></div></article>
+      <article class="pcard"><div class="media"><img src="/assets/images/viomitra.png" alt="VIOMITRA" loading="lazy"></div><div class="pdate"><span class="range">ноя 2022 — ноя 2024</span><span class="dur">2 года 1 мес</span></div><div class="pbody"><h3>VIOMITRA</h3><div class="role">Go Backend Developer</div></div></article>
+      <article class="pcard"><div class="media"><img src="/assets/images/gk_elina.png" alt="ГК «Элина»" loading="lazy"></div><div class="pdate"><span class="range">июн 2025 — авг 2026</span><span class="dur">1 год 3 мес</span></div><div class="pbody"><h3>ГК «Элина»</h3><div class="role">Fullstack Developer</div></div></article>
+      <article class="pcard"><div class="media"><img src="/assets/images/prostor.png" alt="ЖК «Простор»" loading="lazy"></div><div class="pdate"><span class="range">авг 2025 — авг 2026</span><span class="dur">1 год 1 мес</span></div><div class="pbody"><h3>ЖК «Простор»</h3><div class="role">Fullstack Developer</div></div></article>
+      <article class="pcard"><div class="media"><img src="/assets/images/purmarili.png" alt="Пурмарили" loading="lazy"></div><div class="pdate"><span class="range">мая 2024 — сен 2025</span><span class="dur">1 год 5 мес</span></div><div class="pbody"><h3>Пурмарили</h3><div class="role">Fullstack Developer</div></div></article>
+    </div>
   </section>
 
   <!-- APPROACH -->
@@ -345,10 +353,15 @@ footer{border-top:1px solid var(--line);padding:40px 0}
     <div class="caps rv">
       <div class="capinner">
         <div class="shead">
-          <h2 data-i18n="caps.title"></h2>
-          <span class="idx">03 — <span data-i18n="caps.idx"></span></span>
+          <h2 data-i18n="caps.title">Как я работаю</h2>
+          <span class="idx">03 — <span data-i18n="caps.idx">подход</span></span>
         </div>
-        <div id="caps"></div>
+        <div id="caps">
+          <div class="cap"><div class="cn">01</div><div class="ct"><h3>Backend</h3><div class="cd">Микросервисы на Go: goroutines, channels, context, errgroup. Отказоустойчивость и highload — пики до 1300 RPS, p95 &lt; 80 мс.</div></div></div>
+          <div class="cap"><div class="cn">02</div><div class="ct"><h3>Event-driven</h3><div class="cd">Асинхрон на Kafka и RabbitMQ: идемпотентные консьюмеры, transactional outbox, DLQ, at-least-once без потерь.</div></div></div>
+          <div class="cap"><div class="cn">03</div><div class="ct"><h3>Инфраструктура</h3><div class="cd">Kubernetes, Helm, GitLab CI и наблюдаемость: Prometheus, Grafana, OpenTelemetry, Sentry. Профилирование через pprof/trace.</div></div></div>
+          <div class="cap"><div class="cn">04</div><div class="ct"><h3>AI &amp; продукт</h3><div class="cd">Интеграция LLM в прод (Python, LangGraph, pgvector) для автоматизации. Понимаю бизнес-ценность, а не только тикет.</div></div></div>
+        </div>
       </div>
     </div>
   </section>
@@ -356,9 +369,9 @@ footer{border-top:1px solid var(--line);padding:40px 0}
   <!-- CONTACT -->
   <section class="wrap" id="contact">
     <div class="cta-block">
-      <div class="eyebrow rv" style="margin-bottom:22px" data-i18n="contact.eyebrow"></div>
-      <h2 class="rv d1"><span data-i18n="contact.t1"></span> <span class="em" data-i18n="contact.t2"></span></h2>
-      <p class="rv d2" data-i18n="contact.sub"></p>
+      <div class="eyebrow rv" style="margin-bottom:22px" data-i18n="contact.eyebrow">Открыт к задачам и проектам</div>
+      <h2 class="rv d1"><span data-i18n="contact.t1">Обсудим ваш</span> <span class="em" data-i18n="contact.t2">проект?</span></h2>
+      <p class="rv d2" data-i18n="contact.sub">Всегда открыт к новым возможностям и интересным задачам. Напишите — и обсудим, чем я могу помочь.</p>
       <div class="contacts rv d2">
         <a href="https://t.me/vgartg" target="_blank" rel="noopener" class="clink">Telegram</a>
         <a href="https://github.com/vgartg" target="_blank" rel="noopener" class="clink">GitHub</a>
@@ -372,10 +385,10 @@ footer{border-top:1px solid var(--line);padding:40px 0}
   <div class="wrap foot">
     <div class="fl">vgartg<b>.</b></div>
     <nav>
-      <a href="#about" data-i18n="nav.about"></a>
-      <a href="#work" data-i18n="nav.work"></a>
-      <a href="#approach" data-i18n="nav.approach"></a>
-      <a href="#contact" data-i18n="nav.contact"></a>
+      <a href="#about" data-i18n="nav.about">Обо мне</a>
+      <a href="#work" data-i18n="nav.work">Опыт</a>
+      <a href="#approach" data-i18n="nav.approach">Подход</a>
+      <a href="#contact" data-i18n="nav.contact">Контакты</a>
     </nav>
     <div class="fr">© <span id="yr"></span> Горбанёв В.О.</div>
   </div>
