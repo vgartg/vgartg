@@ -26,8 +26,8 @@ jobs:
       - name: Install validator
         run: pip install html5validator
 
-      - name: Validate HTML (markup only, skip Yandex verification file)
+      - name: Validate HTML (markup only, skip search-engine verification files)
         run: >-
           html5validator --root .
-          --blacklist yandex_db44e4fc7cc37646.html
+          --blacklist yandex_db44e4fc7cc37646.html google928d70b7d139e255.html
           --log INFO --ignore "CSS:"
