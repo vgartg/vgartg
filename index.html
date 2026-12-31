@@ -592,6 +592,7 @@ function init(){
     e.preventDefault();
     const v=mail.dataset.mail;
     try{await navigator.clipboard.writeText(v);}catch(_){}
+    if(window.ym)ym(108539322,"reachGoal","email_click");
     showToast(LANG==="ru"?"Почта скопирована":"Email copied");
     location.href="mailto:"+v;
   });
